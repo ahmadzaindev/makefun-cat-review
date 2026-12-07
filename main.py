@@ -12,6 +12,7 @@ and empty bowl routine. The winner is written to entry.txt.
 import os
 
 CANDIDATES = [
+    "Four stars: opens the good cans, warms the chair, but keeps moving the sunbeam I had already claimed.",
     "Three stars: doors open eventually, laptop stays warm, but "
     "the 3am ankle service keeps getting withdrawn without notice.",
     "Three stars: warm laptop, working doors, but he sleeps "
@@ -36,6 +37,7 @@ CANDIDATES = [
 REVIEW = ("stars", "would not adopt", "one star", "five for")
 # One concrete feline detail from the shared house.
 DETAIL = ("laptop", "door", "3am", "zoomies", "ankle", "duvet",
+          "supervise",
           "food", "lap", "chair", "bed")
 # The twist: praise that turns, or a verdict that flips.
 TWIST = ("but", "yet", "eventually", "insists", "ruins it",
